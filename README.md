@@ -225,6 +225,8 @@ D:\MU Projects\DWH-Mining\
 │   ├── download_sources.py           # Setup script, NOAA/Census source downloader
 │   ├── benchmark.py                  # EXPLAIN ANALYZE benchmark runner
 │   ├── benchmark_queries.json        # Benchmark query definitions (Q1-Q5)
+|   ├── H1_Predictiong_how_serious.ipynb # Hypothesis 1
+|   ├── h2_Clustering.ipynb           # Hypothesis 1
 │   ├── requirements.txt              # Pinned Python package dependencies
 │   └── .env                          # Local Python environment credentials
 ├── SQL\
